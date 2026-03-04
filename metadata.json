@@ -1,0 +1,5 @@
+{
+  "name": "Supabase Phone Auth",
+  "description": "A React application with Supabase phone number OTP authentication.",
+  "requestFramePermissions": []
+}
