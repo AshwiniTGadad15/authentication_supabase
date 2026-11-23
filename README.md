@@ -6,6 +6,7 @@ A React application with Supabase phone number OTP authentication, email/passwor
 
 To run this project locally, you will need:
 
+
 1. **Node.js**: Version 18.0.0 or higher. You can download it from [nodejs.org](https://nodejs.org/).
 2. **npm**: Comes bundled with Node.js.
 3. **A Supabase Account**: You need a project set up at [supabase.com](https://supabase.com).
